@@ -4,6 +4,7 @@ const rememberCheckbox = document.getElementById('remember-key');
 const articleInput = document.getElementById('article-input');
 const analyzeBtn = document.getElementById('analyze-btn');
 const resultBox = document.getElementById('result-box');
+const copyBtn = document.getElementById('copy-btn');
 
 // 網頁載入時，自動讀取先前儲存在瀏覽器本機的 Gemini API Key
 const savedKey = localStorage.getItem('my_gemini_api_key');
