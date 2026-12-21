@@ -36,8 +36,8 @@ analyzeBtn.addEventListener('click', async () => {
   resultBox.textContent = '正在呼叫 Gemini 閱讀並整理重點，請稍候...';
 
   try {
-    // 呼叫 Google Gemini API (使用最新且快速的 gemini-2.5-flash 模型)
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+    // 呼叫 Google Gemini API (使用最新的 gemini-3.5-flash-lite 模型)
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(apiKey)}`;
 
     const response = await fetch(url, {
       method: 'POST',
