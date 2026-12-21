@@ -75,3 +75,16 @@ analyzeBtn.addEventListener('click', async () => {
     analyzeBtn.textContent = '開始分析';
   }
 });
+
+// 監聽「複製結果」按鈕點擊事件
+copyBtn.addEventListener('click', async () => {
+  const textToCopy = resultBox.textContent;
+  if (!textToCopy || textToCopy.startsWith('等待輸入內容')) return;
+
+  await navigator.clipboard.writeText(textToCopy);
+  const originalText = copyBtn.textContent;
+  copyBtn.textContent = '已複製！';
+  setTimeout(() => {
+    copyBtn.textContent = originalText;
+  }, 1500);
+});
