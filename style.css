@@ -103,11 +103,30 @@ button:disabled {
   margin-top: 24px;
 }
 
+.result-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
 .result-header {
   font-size: 13px;
   font-weight: 600;
   color: #7a756d;
-  margin-bottom: 6px;
+}
+
+.secondary-btn {
+  width: auto;
+  padding: 5px 12px;
+  font-size: 13px;
+  background-color: #e6e2d8;
+  color: #3d3b38;
+  border-radius: 6px;
+}
+
+.secondary-btn:hover {
+  background-color: #d5cfc3;
 }
 
 .result-area {
