@@ -33,9 +33,12 @@
     <!-- 執行按鈕（id="analyze-btn" 是給 JS 監聽點擊用的） -->
     <button id="analyze-btn">開始分析</button>
 
-    <!-- 顯示結果區（id="result-box" 是給 JS 塞入 AI 回覆用的） -->
+<!-- 顯示結果區（id="result-box" 是給 JS 塞入 AI 回覆用的） -->
     <div class="result-wrapper">
-      <div class="result-header">分析結果</div>
+      <div class="result-header-row">
+        <span class="result-header">分析結果</span>
+        <button id="copy-btn" class="secondary-btn" type="button">複製結果</button>
+      </div>
       <div id="result-box" class="result-area">等待輸入內容並點擊「開始分析」...</div>
     </div>
   </div>
