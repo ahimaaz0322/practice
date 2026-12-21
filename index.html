@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini AI 文本重點分析器</title>
+  <!-- 【連結 A】把外觀設計檔 style.css 綁進來 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Gemini AI 文本重點分析器</h1>
+      <p class="subtitle">輸入文章或筆記，自動提煉核心重點與分類標籤</p>
+    </header>
+
+    <!-- 區塊 1：API Key 設定 -->
+    <div class="form-group">
+      <label for="api-key">1. 你的 Gemini API Key：</label>
+      <input type="password" id="api-key" placeholder="貼上 AIzaSy 開頭的金鑰...">
+      <label class="checkbox-label">
+        <input type="checkbox" id="remember-key"> 記住金鑰（僅儲存在你自己的瀏覽器，不會上傳至 GitHub）
+      </label>
+    </div>
+
+    <!-- 區塊 2：輸入文章 -->
+    <div class="form-group">
+      <label for="article-input">2. 要分析的文章內容：</label>
+      <textarea id="article-input" rows="6" placeholder="把文章、演出心得或長篇筆記貼在這裡..."></textarea>
+    </div>
+
+    <!-- 執行按鈕（id="analyze-btn" 是給 JS 監聽點擊用的） -->
+    <button id="analyze-btn">開始分析</button>
+
+    <!-- 顯示結果區（id="result-box" 是給 JS 塞入 AI 回覆用的） -->
+    <div class="result-wrapper">
+      <div class="result-header">分析結果</div>
+      <div id="result-box" class="result-area">等待輸入內容並點擊「開始分析」...</div>
+    </div>
+  </div>
+
+  <!-- 【連結 B】把互動邏輯檔 script.js 綁進來（放最下面確保骨架先載入） -->
+  <script src="script.js"></script>
+</body>
+</html>
