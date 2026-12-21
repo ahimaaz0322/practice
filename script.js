@@ -4,6 +4,7 @@ const rememberCheckbox = document.getElementById('remember-key');
 const articleInput = document.getElementById('article-input');
 const analyzeBtn = document.getElementById('analyze-btn');
 const resultBox = document.getElementById('result-box');
+const copyBtn = document.getElementById('copy-btn');
 
 // 網頁載入時，自動讀取先前儲存在瀏覽器本機的 Gemini API Key
 const savedKey = localStorage.getItem('my_gemini_api_key');
@@ -73,4 +74,17 @@ analyzeBtn.addEventListener('click', async () => {
     analyzeBtn.disabled = false;
     analyzeBtn.textContent = '開始分析';
   }
+});
+
+// 監聽「複製結果」按鈕點擊事件
+copyBtn.addEventListener('click', async () => {
+  const textToCopy = resultBox.textContent;
+  if (!textToCopy || textToCopy.startsWith('等待輸入內容')) return;
+
+  await navigator.clipboard.writeText(textToCopy);
+  const originalText = copyBtn.textContent;
+  copyBtn.textContent = '已複製！';
+  setTimeout(() => {
+    copyBtn.textContent = originalText;
+  }, 1500);
 });
